@@ -26,9 +26,8 @@
 ## 📁 Proyectos previos
 
 - **Sudoku** – Trabajo final para la materia de Plataformas Abiertas II donde se creó un sudoku usando HTML y JavaScript
-  https://github.com/Crix-cmd/TestProyectoFinal.git
-- **Cambiar puertos de un contenedor de Docker** – Cambiar los puertos de un contenedor de Docker
-  
+  https://github.com/Ferchouu/Sudoku.git
+- **Alta de Materias** – Trabajo final de Plataformas Abiertas I sobre un Backend en Java para dar de alta materias, alumnos y profesores
   https://github.com/Crix-cmd/sample-app.git
 
 
