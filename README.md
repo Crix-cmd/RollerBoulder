@@ -25,10 +25,10 @@
 
 ## 📁 Proyectos previos
 
-- **Sudoku** – Trabajo final para la materia de Plataformas Abiertas II donde se creó un sudoku usando HTML y JavaScript
+- **Sudoku** – Trabajo final colaborativo para la materia de Plataformas Abiertas II donde se creó un sudoku usando HTML y JavaScript
   https://github.com/Ferchouu/Sudoku.git
-- **Alta de Materias** – Trabajo final de Plataformas Abiertas I sobre un Backend en Java para dar de alta materias, alumnos y profesores
-  https://github.com/Crix-cmd/sample-app.git
+- **Alta de Materias** – Trabajo final colaborativo de Plataformas Abiertas I sobre un Backend en Java para dar de alta materias, alumnos y profesores
+  https://github.com/Kynigos12kl/ProyectoCursos.git
 
 
 --
